@@ -1,0 +1,69 @@
+
+{
+    "request_id": "6a28a6f5-3703-4588-b663-9058893aa2fa",
+    "sessions": [
+        {
+            "id": "d18b91e4-b7af-4f43-b216-f533a69953aa",
+            "name": "efadmin_dcv_linux",
+            "owner": "efadmin",
+            "server": {
+                "id": "cmhlbC1kY3YtMTkyLjE2OC4xLjI2LWFiNzE4MmRjZTZlZTQ1NWNhYTVhM2Y5NzYwZjJiODVi",
+                "ip": "192.168.1.26",
+                "hostname": "rhel-dcv",
+                "port": "8443",
+                "endpoints": [
+                    {
+                        "ip_address": "0.0.0.0",
+                        "port": 8443,
+                        "web_url_path": "/",
+                        "protocol": "HTTP"
+                    },
+                    {
+                        "ip_address": "::",
+                        "port": 8443,
+                        "web_url_path": "/",
+                        "protocol": "HTTP"
+                    },
+                    {
+                        "ip_address": "0.0.0.0",
+                        "port": 8443,
+                        "web_url_path": "",
+                        "protocol": "QUIC"
+                    },
+                    {
+                        "ip_address": "::",
+                        "port": 8443,
+                        "web_url_path": "",
+                        "protocol": "QUIC"
+                    }
+                ],
+                "web_url_path": "/",
+                "version": "2025.0.20103",
+                "session_manager_agent_version": "2025.0.0",
+                "availability": "AVAILABLE",
+                "console_session_count": 0,
+                "virtual_session_count": 1,
+                "tags": [
+                    {
+                        "key": "dcv:max-concurrent-sessions-per-user",
+                        "value": "1"
+                    },
+                    {
+                        "key": "dcv:max-virtual-sessions",
+                        "value": "-1"
+                    },
+                    {
+                        "key": "dcv:os-family",
+                        "value": "linux"
+                    }
+                ]
+            },
+            "type": "VIRTUAL",
+            "state": "READY",
+            "creation_time": "2026-01-21T05:49:29.764000+00:00",
+            "last_disconnection_time": "2026-01-23T02:24:35.364000+00:00",
+            "num_of_connections": 0,
+            "storage_root": "%home%"
+        }
+    ]
+}
